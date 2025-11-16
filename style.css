@@ -1,0 +1,115 @@
+/* =============================
+   تنسيقات عامة للصفحة
+============================= */
+body {
+    font-family: "Cairo", sans-serif;
+    background: linear-gradient(135deg, #fff0f5, #ffe4e1);
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* =============================
+   العناوين
+============================= */
+h1 {
+    background-color: #ffb6c1;
+    color: white;
+    padding: 15px;
+    margin: 0;
+    border-bottom: 3px solid #f08080;
+    font-size: 28px;
+}
+
+h2 {
+    color: #e75480;
+    margin-top: 30px;
+    font-size: 22px;
+}
+
+/* =============================
+   الفقرات والنصوص
+============================= */
+p {
+    width: 80%;
+    margin: 10px auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* =============================
+   الصور
+============================= */
+img {
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 10px;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+}
+
+/* =============================
+   سعر الزهرة
+============================= */
+.price {
+    background-color: #ffe4e1;
+    color: #c71585;
+    font-weight: bold;
+    display: inline-block;
+    padding: 8px 15px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    border: 2px solid #ffb6c1;
+    transition: all 0.3s ease;
+}
+
+.price:hover {
+    background-color: #ffb6c1;
+    color: white;
+}
+
+/* =============================
+   تنسيق الصفحة بشكل منظم
+============================= */
+body > h1 {
+    border-radius: 0 0 20px 20px;
+}
+
+h2 + p + img {
+    margin-bottom: 10px;
+}
+
+/* =============================
+   تحسين مظهر الخطوط على الشاشات
+============================= */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+ /* =============================
+   أزرار الشراء
+============================= */
+.buy-btn {
+    background-color: #e75480;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 40px;
+}
+
+.buy-btn:hover {
+    background-color: #ffb6c1;
+    color: #333;
+    transform: scale(1.08);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
